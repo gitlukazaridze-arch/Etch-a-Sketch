@@ -1,1 +1,1 @@
-# Etch-a-Sketch
+Created a sketching software, where you can choose the number of squares per side and color of the squares when sketching
